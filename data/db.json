@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "System Administrator Operations",
+      "email": "admin@storerate.com",
+      "password": "Admin123!",
+      "address": "HQ-7 Central Terminal Building, Security Level 4, Tech Corridor",
+      "role": "admin",
+      "createdAt": "2026-06-01T12:00:00Z"
+    },
+    {
+      "id": "owner-1",
+      "name": "Marcus Alexander Smith MD",
+      "email": "owner@storerate.com",
+      "password": "Owner123!",
+      "address": "124 Fashion Ave, Metropolis, Business Plaza NY-10023",
+      "role": "owner",
+      "storeId": "store-1",
+      "createdAt": "2026-06-02T10:00:00Z"
+    },
+    {
+      "id": "owner-2",
+      "name": "Elizabeth Bennet-Darcy Owner",
+      "email": "owner-green@storerate.com",
+      "password": "Owner123!",
+      "address": "88 Harvest Way, Springfield, Organic Center Building 12",
+      "role": "owner",
+      "storeId": "store-2",
+      "createdAt": "2026-06-03T11:00:00Z"
+    },
+    {
+      "id": "user-1",
+      "name": "John Alexander Smith Senior",
+      "email": "user@storerate.com",
+      "password": "User123!",
+      "address": "Street, City, Zip Code, Manhattan New York, USA",
+      "role": "user",
+      "createdAt": "2026-06-04T09:00:00Z"
+    },
+    {
+      "id": "user-2",
+      "name": "Marcus Sterling Professional",
+      "email": "marcus@storerate.com",
+      "password": "User123!",
+      "address": "45 Broadway Plaza, Retail & Service Tech District",
+      "role": "user",
+      "createdAt": "2026-06-05T09:30:00Z"
+    },
+    {
+      "id": "user-3",
+      "name": "Elena Rodriguez Local Guide",
+      "email": "elena@storerate.com",
+      "password": "User123!",
+      "address": "99 Hillside Terrace, Springfield, OR 97477",
+      "role": "user",
+      "createdAt": "2026-06-06T14:15:00Z"
+    },
+    {
+      "id": "user-4",
+      "name": "James Dalton Enthusiastic Tester",
+      "email": "james@storerate.com",
+      "password": "User123!",
+      "address": "Main St & 5th, Riverside Boulevard, CA 92501",
+      "role": "user",
+      "createdAt": "2026-06-07T16:45:00Z"
+    },
+    {
+      "id": "user_1781461364842",
+      "name": "ANJALI MINAKSHI",
+      "email": "anjali.minakshi29@gmail.com",
+      "address": "TW -2, BLOCK - GAURI, ROAD NO-04, VASTU VIHAR, PHASE-2,",
+      "password": "A@123456",
+      "role": "admin",
+      "createdAt": "2026-06-14T18:22:44.842Z"
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-1",
+      "name": "Luxe Threads Boutique LLC",
+      "email": "luxe@threads.com",
+      "address": "124 Fashion Ave, Metropolis, Business Plaza NY-10023",
+      "createdAt": "2026-06-02T10:00:00Z"
+    },
+    {
+      "id": "store-2",
+      "name": "Green Grocer Organic Cooperative",
+      "email": "green@grocer.org",
+      "address": "88 Harvest Way, Springfield, Organic Center Building 12",
+      "createdAt": "2026-06-03T11:00:00Z"
+    },
+    {
+      "id": "store-3",
+      "name": "TechNexus Hub Electronics",
+      "email": "nexus@techhub.com",
+      "address": "42 Silicon Drive, Tech City, Corridor Route 10A",
+      "createdAt": "2026-06-04T12:00:00Z"
+    },
+    {
+      "id": "store-4",
+      "name": "Grand Plaza Goods Department",
+      "email": "plaza@goods.com",
+      "address": "Main St & 5th, Riverside Boulevard, CA 92501",
+      "createdAt": "2026-06-05T13:00:00Z"
+    }
+  ],
+  "ratings": [
+    {
+      "id": "rating-1",
+      "storeId": "store-1",
+      "userId": "user-2",
+      "userName": "Marcus Sterling Professional",
+      "rating": 5,
+      "updatedAt": "2026-06-11T09:20:00Z"
+    },
+    {
+      "id": "rating-2",
+      "storeId": "store-1",
+      "userId": "user-3",
+      "userName": "Elena Rodriguez Local Guide",
+      "rating": 4,
+      "updatedAt": "2026-06-11T08:15:00Z"
+    },
+    {
+      "id": "rating-3",
+      "storeId": "store-1",
+      "userId": "user-4",
+      "userName": "James Dalton Enthusiastic Tester",
+      "rating": 5,
+      "updatedAt": "2026-06-10T15:30:00Z"
+    },
+    {
+      "id": "rating-4",
+      "storeId": "store-2",
+      "userId": "user-3",
+      "userName": "Elena Rodriguez Local Guide",
+      "rating": 3,
+      "updatedAt": "2026-06-11T07:45:00Z"
+    },
+    {
+      "id": "rating-5",
+      "storeId": "store-3",
+      "userId": "user-2",
+      "userName": "Marcus Sterling Professional",
+      "rating": 5,
+      "updatedAt": "2026-06-11T05:12:00Z"
+    },
+    {
+      "id": "rating-6",
+      "storeId": "store-3",
+      "userId": "user-3",
+      "userName": "Elena Rodriguez Local Guide",
+      "rating": 4,
+      "updatedAt": "2026-06-10T12:00:00Z"
+    },
+    {
+      "id": "rating-7",
+      "storeId": "store-4",
+      "userId": "user-4",
+      "userName": "James Dalton Enthusiastic Tester",
+      "rating": 4,
+      "updatedAt": "2026-06-09T18:30:00Z"
+    }
+  ]
+}

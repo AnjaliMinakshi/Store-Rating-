@@ -1,0 +1,6 @@
+{
+  "name": "StoreRate",
+  "description": "A comprehensive role-based Store Rating Management System for users, store owners, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
